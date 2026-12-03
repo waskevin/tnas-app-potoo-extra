@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/lmxrd/potoo:0.7.0
+    ports:
+      - "8000"
+    volumes:
+      - /data
+    restart: unless-stopped
